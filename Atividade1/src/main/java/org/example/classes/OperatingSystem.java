@@ -22,7 +22,7 @@ public class OperatingSystem {
     public void handleSystemCall(SystemCall call) {
         // A chamada de sistema é tratada no modo núcleo
         switchToKernelMode();
-        System.out.println("SO da VM " + vmId + ": Atendendo a chamada de sistema de tipo '" + call.getType() + "'.");
+        System.out.println("SO da VM " + vmId + ": Atendendo 6a chamada de sistema de tipo '" + call.getType() + "'.");
 
         if (call.getType().equals(SystemCall.RECEIVE_DATA)) {
             System.out.println("SO da VM " + vmId + ": Processando dados recebidos - '" + call.getData() + "'.");
